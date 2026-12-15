@@ -6,7 +6,7 @@
   <meta name="description" content="Solve a double half-sine shock pulse whose maximax pseudo-velocity SRS stays above a tripartite boundary (D0, V0, A0), with optional fixed parameters. Offline, SI units, times in ms.">
   <link rel="icon" type="image/png" href="../assets/img/favicon.png">
   <title>SRS Envelope Solver: double half-sine shock pulse</title>
-  <meta name="last-updated" content="2026-12-08T15:10:00Z">
+  <meta name="last-updated" content="2026-12-15T16:45:00Z">
   <link rel="stylesheet" href="../assets/vendor/bootstrap/bootstrap.min.css">
   <link rel="stylesheet" href="../assets/css/template.css">
 </head>
@@ -35,10 +35,10 @@
             <div class="card-header">Boundary lines (tripartite requirement)</div>
             <div class="card-body d-flex flex-column gap-3">
               <div>
-                <label for="in-d0-slider" class="form-label">Displacement line D0 <output id="in-d0-out" class="result-value" for="in-d0-slider">0.01</output></label>
-                <input type="range" class="form-range" id="in-d0-slider" min="0.0001" max="1" step="0.0001" value="0.01">
+                <label for="in-d0-slider" class="form-label">Displacement line D0 <output id="in-d0-out" class="result-value" for="in-d0-slider">0.2</output></label>
+                <input type="range" class="form-range" id="in-d0-slider" min="0.0001" max="1" step="0.0001" value="0.2">
                 <div class="input-group input-group-sm mt-1">
-                  <input type="number" class="form-control" id="in-d0" min="0.000001" max="10" step="any" value="0.01">
+                  <input type="number" class="form-control" id="in-d0" min="0.000001" max="10" step="any" value="0.2">
                   <span class="input-group-text">m</span>
                 </div>
               </div>
@@ -51,10 +51,10 @@
                 </div>
               </div>
               <div>
-                <label for="in-a0-slider" class="form-label">Acceleration line A0 <output id="in-a0-out" class="result-value" for="in-a0-slider">1000</output></label>
-                <input type="range" class="form-range" id="in-a0-slider" min="10" max="10000" step="10" value="1000">
+                <label for="in-a0-slider" class="form-label">Acceleration line A0 <output id="in-a0-out" class="result-value" for="in-a0-slider">500</output></label>
+                <input type="range" class="form-range" id="in-a0-slider" min="10" max="10000" step="10" value="500">
                 <div class="input-group input-group-sm mt-1">
-                  <input type="number" class="form-control" id="in-a0" min="0.000001" max="100000000" step="any" value="1000">
+                  <input type="number" class="form-control" id="in-a0" min="0.000001" max="100000000" step="any" value="500">
                   <span class="input-group-text">m/s&sup2;</span>
                 </div>
               </div>
@@ -68,21 +68,21 @@
               <div>
                 <label for="in-fmin" class="form-label">f_min</label>
                 <div class="input-group input-group-sm">
-                  <input type="number" class="form-control" id="in-fmin" min="0.01" max="1000000" step="any" value="20">
+                  <input type="number" class="form-control" id="in-fmin" min="0.01" max="1000000" step="any" value="0.1">
                   <span class="input-group-text">Hz</span>
                 </div>
               </div>
               <div>
                 <label for="in-fmax" class="form-label">f_max</label>
                 <div class="input-group input-group-sm">
-                  <input type="number" class="form-control" id="in-fmax" min="0.02" max="10000000" step="any" value="500">
+                  <input type="number" class="form-control" id="in-fmax" min="0.02" max="10000000" step="any" value="1000">
                   <span class="input-group-text">Hz</span>
                 </div>
               </div>
               <div>
                 <label for="in-q" class="form-label">Damping Q (= 1/(2&zeta;))</label>
                 <div class="input-group input-group-sm">
-                  <input type="number" class="form-control" id="in-q" min="0.6" max="1000" step="0.5" value="10">
+                  <input type="number" class="form-control" id="in-q" min="0.6" max="1000" step="0.5" value="50">
                   <span class="input-group-text">&mdash;</span>
                 </div>
               </div>

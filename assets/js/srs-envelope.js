@@ -175,12 +175,12 @@
     var a2mag = [Math.min(Math.abs(bA2[0]), Math.abs(bA2[1])), Math.max(Math.abs(bA2[0]), Math.abs(bA2[1]))];
     if (!(a2mag[1] > a2mag[0])) a2mag = [1e-12, 1e12];
     return {
-      D0: num(els.d0n, 1e-6, 10, 0.01),
+      D0: num(els.d0n, 1e-6, 10, 0.2),
       V0: num(els.v0n, 1e-6, 1e5, 5),
       A0: num(els.a0n, 1e-6, 1e8, 1000),
-      fMin: num(els.fMin, 0.01, 1e6, 20),
-      fMax: num(els.fMax, 0.02, 1e7, 500),
-      Q: num(els.q, 0.6, 1000, 10),
+      fMin: num(els.fMin, 0.01, 1e6, 0.1),
+      fMax: num(els.fMax, 0.02, 1e7, 1000),
+      Q: num(els.q, 0.6, 1000, 50),
       gD: num(els.gD, 1, 10, 1.2),
       gV: num(els.gV, 1, 10, 1.2),
       gA: num(els.gA, 1, 10, 1.2),
