@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="Ship2DCrossSectionTool icon">
+  <rect x="4" y="4" width="88" height="88" rx="16" fill="none" stroke="#708090" stroke-width="2.5"/>
+  <g transform="translate(0, -1)">
+    <rect x="20" y="26" width="56" height="8" rx="2" fill="#272974" stroke="#708090" stroke-width="1.5"/>
+    <path d="M20 38 H76 L68 64 Q66 72 58 72 H38 Q30 72 28 64 Z" fill="#272974" stroke="#708090" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M35 43 V65 M48 43 V68 M61 43 V65 M29 52 H67" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -19,7 +19,7 @@ All results use SI units. No external network resources are used — open
   button + `Esc` to reset the search, sort (default / A–Z / recently added via
   `data-updated`), and shareable filter state in the URL hash
   (`index.html#q=...&cat=...&sort=...`).
-- `tools/<tool-name>.html` — one standalone HTML file per tool.
+- `tools/<tool-name>.html` — one standalone HTML file per locally hosted tool.
 - `tools/template.html` — general copy-paste starter for new tool pages. It
   contains one example of every supported field type, wired by
   `assets/js/template-tool.js` (demo model `y = A·sin(2πfx)`):
@@ -71,6 +71,10 @@ All results use SI units. No external network resources are used — open
   moment of area and section modulus of beam sections (I-beam, flat bar, bulb
   profile, tubes) with a section drawing; dropdown of standard bulb flats
   (EN 10067 / DIN 1025-2 via `assets/data/bulb-profiles.js`); mm inputs, SI results.
+- [Ship2DCrossSectionTool](https://github.com/checkeredvibe/Ship2DCrossSectionTool)
+  (category `mechanics`; external GitHub tile) — Python tool for assessing the
+  structural design of 2D ship cross sections. Its tile opens the repository in
+  a new tab; no local HTML tool page is included.
 - `tools/graph-digitizer.html` (category `data`) — digitize scanned graphs: image
   upload, 4-point homography calibration (skew/perspective/log-safe),
   click-to-read values, multiple series, re-plot, CSV/PNG export.
@@ -112,6 +116,10 @@ All results use SI units. No external network resources are used — open
   terms a user would actually type (at least five keywords per tool).
 - Tile `data-category` drives the category filter chips; `data-updated`
   (ISO date) drives the "Recently added" sort.
+- Tiles normally link to `tools/<tool-name>.html`. A separately developed tool
+  may instead link to its external GitHub repository with `target="_blank"` and
+  `rel="noopener noreferrer"`; this user-initiated link does not add a remote
+  resource dependency to the offline dashboard.
 - Footer: "TG2026 - Make sure you validate your calculations before using them
   for professional purposes." plus a bottom-left "Last updated on: <date>
   <HH:MM:SS> CET" timestamp (converted to the Europe/Amsterdam timezone and
